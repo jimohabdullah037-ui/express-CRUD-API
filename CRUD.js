@@ -58,7 +58,6 @@ app.put("/products/:id",(req,res)=>{
     }
 });
 
-
 app.delete("/products/:id",(req,res)=>{
     const productId=Number(req.params.id);
     const productIndex=products.findIndex(p=>p.id===productId);
